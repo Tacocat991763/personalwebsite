@@ -84,6 +84,11 @@ const headerEl = `
 	<header>
 		<h1>The Screamin Banana</h1>
 	</header>
+  <style>
+    html {
+      cursor: url("https://cdn.hackclub.com/01a225f5-6f64-7ec1-ba8e-89d42d9e2b0a/transcursor.png"), auto;
+    }
+  </style>
 `;
 
 // Insert your footer HTML inside these ``. You can use HTML as usual.
@@ -92,7 +97,7 @@ const footerEl = `
 `;
 const artEl1 = `
     <art1>
-        <a href="https://www.wattpad.com/story/334295407-random-imagines-countryhumans-old-version"><img src="americaXengland.jpeg" alt="americaXengland" width="80" height="100"></a>
+
     </art1>
 `;
 
