@@ -82,7 +82,7 @@ const nesting = getNestingString();
 // Insert your header HTML inside these ``. You can use HTML as usual.
 const headerEl = `
 	<header>
-		<h1>The Screamin Banana</h1>
+    <h1>The Screamin Banana</h1>
 	</header>
   <style>
     html {
@@ -145,7 +145,6 @@ const sidebarEl2 = `
         <a href="https://tamanotchi.world/38336c"><img src="https://tamanotchi.world/i2/38336" alt="It's tamaNOTchi! Click to feed!"></a>
         <a href="https://tamanotchi.world/38354c"><img src="https://tamanotchi.world/i2/38354" alt="It's tamaNOTchi! Click to feed!"></a>
         <br>
-        <p>Hit counter</p>
         <script type="text/javascript" src="https://counter.websiteout.com/js/24/6/0/0"></script>
     </rightsidebar>
 `;
